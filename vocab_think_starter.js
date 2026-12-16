@@ -600,6 +600,33 @@ wordBank["Think Starter"] = {
         { en: "national", cn: "国家的；全国的", phonetic: "/ˈnæʃnəl/" },
         { en: "interesting", cn: "有趣的", phonetic: "/ˈɪntrəstɪŋ/" },
         { en: "different", cn: "不同的", phonetic: "/ˈdɪfrənt/" },
+    ],
+
+    "Unit 9 Lesson 2": [
+        // ---- 需掌握 ----
+        { en: "butter", cn: "黄油", phonetic: "/ˈbʌtə(r)/" },
+        { en: "honey", cn: "蜂蜜", phonetic: "/ˈhʌni/" },
+        { en: "extra", cn: "额外的", phonetic: "/ˈekstrə/" },
+        { en: "later", cn: "之后", phonetic: "/ˈleɪtə(r)/" },
+        { en: "dessert", cn: "甜点", phonetic: "/dɪˈzɜːt/" },
+        { en: "healthy", cn: "健康的", phonetic: "/ˈhelθi/" },
+        { en: "unhealthy", cn: "不健康的", phonetic: "/ʌnˈhelθi/" },
+        { en: "delicious", cn: "美味的", phonetic: "/dɪˈlɪʃəs/" },
+        { en: "sweet", cn: "甜的", phonetic: "/swiːt/" },
+        { en: "expert", cn: "专家", phonetic: "/ˈekspɜːt/" },
+        { en: "programme", cn: "节目", phonetic: "/ˈprəʊɡræm/" },
+        { en: "bill", cn: "账单", phonetic: "/bɪl/" },
+        { en: "would like", cn: "想要", phonetic: "/wʊd ˈlaɪk/" },
+        { en: "of course", cn: "当然", phonetic: "/əv ˈkɔːs/" },
+        // ---- 只认读 ----
+        { en: "order", cn: "点餐；订购", phonetic: "/ˈɔːdə(r)/", spell: false },
+        { en: "chip", cn: "薯条", phonetic: "/tʃɪp/", spell: false },
+        { en: "toast", cn: "烤面包片", phonetic: "/təʊst/", spell: false },
+        { en: "cereal", cn: "麦片", phonetic: "/ˈsɪəriəl/", spell: false },
+        { en: "yoghurt", cn: "酸奶", phonetic: "/ˈjɒɡət/", spell: false },
+        { en: "menu", cn: "菜单", phonetic: "/ˈmenjuː/", spell: false },
+        { en: "waiter", cn: "服务员", phonetic: "/ˈweɪtə(r)/", spell: false },
+        { en: "customer", cn: "顾客", phonetic: "/ˈkʌstəmə(r)/", spell: false },
     ]
 
 };
