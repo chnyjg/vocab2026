@@ -627,6 +627,23 @@ wordBank["Think Starter"] = {
         { en: "menu", cn: "菜单", phonetic: "/ˈmenjuː/", spell: false },
         { en: "waiter", cn: "服务员", phonetic: "/ˈweɪtə(r)/", spell: false },
         { en: "customer", cn: "顾客", phonetic: "/ˈkʌstəmə(r)/", spell: false },
+    ],
+
+    "Unit 9 Lesson 3": [
+        // ---- 需掌握 ----
+        { en: "almost", cn: "几乎；差不多", phonetic: "/ˈɔːlməʊst/" },
+        { en: "oven", cn: "烤箱；炉子", phonetic: "/ˈʌvn/" },
+        { en: "mushroom", cn: "蘑菇", phonetic: "/ˈmʌʃruːm/" },
+        { en: "plan", cn: "计划；打算", phonetic: "/plæn/" },
+        { en: "list", cn: "清单；列表", phonetic: "/lɪst/" },
+        { en: "order", cn: "点餐；订购", phonetic: "/ˈɔːdə(r)/" },
+        { en: "chip", cn: "薯条", phonetic: "/tʃɪp/" },
+        { en: "menu", cn: "菜单", phonetic: "/ˈmenjuː/" },
+        { en: "waiter", cn: "服务员", phonetic: "/ˈweɪtə(r)/" },
+        { en: "customer", cn: "顾客", phonetic: "/ˈkʌstəmə(r)/" },
+        { en: "shop assistant", cn: "售货员；店员", phonetic: "/ʃɒp əˈsɪstənt/" },
+        { en: "a bit of", cn: "一点点；少许", phonetic: "/ə ˈbɪt əv/" },
+        { en: "be careful", cn: "小心；当心", phonetic: "/biː ˈkeəfl/" },
     ]
 
 };
