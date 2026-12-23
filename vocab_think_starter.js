@@ -570,6 +570,14 @@ wordBank["Think Starter"] = {
         { en: "platform", cn: "平台", phonetic: "/ˈplætfɔːm/" },
         { en: "midnight", cn: "午夜", phonetic: "/ˈmɪdnaɪt/" },
         { en: "over", cn: "结束的；在……上方", phonetic: "/ˈəʊvə(r)/" },
+        // ---- 服装类（第29次课复习页 P74-77 补录）----
+        { en: "T-shirt", cn: "T恤衫", phonetic: "/ˈtiː ʃɜːt/" },
+        { en: "gloves", cn: "手套", phonetic: "/ɡlʌvz/" },
+        { en: "sunglasses", cn: "墨镜；太阳镜", phonetic: "/ˈsʌnɡlɑːsɪz/" },
+        { en: "jeans", cn: "牛仔裤", phonetic: "/dʒiːnz/" },
+        { en: "skirt", cn: "短裙", phonetic: "/skɜːt/" },
+        { en: "trousers", cn: "长裤", phonetic: "/ˈtraʊzəz/" },
+        { en: "scarf", cn: "围巾", phonetic: "/skɑːf/" },
         // ---- 只认读 ----
         { en: "completely", cn: "完全地，彻底地", phonetic: "/kəmˈpliːtli/", spell: false },
         { en: "exactly", cn: "恰好，正是；精确地", phonetic: "/ɪɡˈzæktli/", spell: false },
@@ -584,6 +592,7 @@ wordBank["Think Starter"] = {
         { en: "dress", cn: "连衣裙；衣服", phonetic: "/dres/" },
         { en: "shirt", cn: "衬衫", phonetic: "/ʃɜːt/" },
         { en: "socks", cn: "袜子", phonetic: "/sɒks/" },
+        { en: "trainers", cn: "运动鞋；球鞋", phonetic: "/ˈtreɪnəz/" },
         // ---- 只认读 ----
         { en: "local", cn: "当地的；本地的", phonetic: "/ˈləʊkl/", spell: false },
         { en: "strange", cn: "奇怪的；陌生的", phonetic: "/streɪndʒ/", spell: false },
@@ -593,13 +602,19 @@ wordBank["Think Starter"] = {
 
     "Unit 8 Lesson 3": [
         // ---- 需掌握 ----
-        // 注：本课截图在 different 处截断，后续词待补
         { en: "band", cn: "乐队", phonetic: "/bænd/" },
         { en: "fantastic", cn: "极好的；了不起的", phonetic: "/fænˈtæstɪk/" },
         { en: "celebrate", cn: "庆祝", phonetic: "/ˈselɪbreɪt/" },
         { en: "national", cn: "国家的；全国的", phonetic: "/ˈnæʃnəl/" },
         { en: "interesting", cn: "有趣的", phonetic: "/ˈɪntrəstɪŋ/" },
         { en: "different", cn: "不同的", phonetic: "/ˈdɪfrənt/" },
+        // ---- 右列（第28次课 P80-81 补全）----
+        { en: "popular", cn: "受欢迎的", phonetic: "/ˈpɒpjələ(r)/" },
+        { en: "famous", cn: "有名的；著名的", phonetic: "/ˈfeɪməs/" },
+        { en: "perform", cn: "表演", phonetic: "/pəˈfɔːm/" },
+        { en: "traditional", cn: "传统的", phonetic: "/trəˈdɪʃənl/" },
+        { en: "instrument", cn: "乐器", phonetic: "/ˈɪnstrəmənt/" },
+        { en: "tourist", cn: "游客", phonetic: "/ˈtʊərɪst/" },
     ],
 
     "Unit 9 Lesson 1": [
