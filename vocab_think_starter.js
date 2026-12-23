@@ -602,6 +602,34 @@ wordBank["Think Starter"] = {
         { en: "different", cn: "不同的", phonetic: "/ˈdɪfrənt/" },
     ],
 
+    "Unit 9 Lesson 1": [
+        // ---- 需掌握 ----
+        { en: "meat", cn: "肉类", phonetic: "/miːt/" },
+        { en: "chicken", cn: "鸡肉；鸡", phonetic: "/ˈtʃɪkɪn/" },
+        { en: "beef", cn: "牛肉", phonetic: "/biːf/" },
+        { en: "steak", cn: "牛排", phonetic: "/steɪk/" },
+        { en: "lamb", cn: "羊肉；羊", phonetic: "/læm/" },
+        { en: "hamburger", cn: "汉堡", phonetic: "/ˈhæmbɜːɡə(r)/" },
+        { en: "fruit", cn: "水果", phonetic: "/fruːt/" },
+        { en: "apple", cn: "苹果", phonetic: "/ˈæpl/" },
+        { en: "banana", cn: "香蕉", phonetic: "/bəˈnɑːnə/" },
+        { en: "orange", cn: "橘子；橙子", phonetic: "/ˈɒrɪndʒ/" },
+        { en: "vegetable", cn: "蔬菜", phonetic: "/ˈvedʒtəbl/" },
+        { en: "potato", cn: "土豆", phonetic: "/pəˈteɪtəʊ/" },
+        { en: "tomato", cn: "西红柿", phonetic: "/təˈmɑːtəʊ/" },
+        { en: "carrot", cn: "胡萝卜", phonetic: "/ˈkærət/" },
+        { en: "pepper", cn: "青椒；胡椒", phonetic: "/ˈpepə(r)/" },
+        { en: "drink", cn: "饮料；喝", phonetic: "/drɪŋk/" },
+        { en: "coffee", cn: "咖啡", phonetic: "/ˈkɒfi/" },
+        { en: "tea", cn: "茶", phonetic: "/tiː/" },
+        { en: "milk", cn: "牛奶", phonetic: "/mɪlk/" },
+        { en: "juice", cn: "果汁", phonetic: "/dʒuːs/" },
+        // ---- 只认读 ----
+        { en: "expert", cn: "专家", phonetic: "/ˈekspɜːt/", spell: false },
+        { en: "programme", cn: "节目；项目", phonetic: "/ˈprəʊɡræm/", spell: false },
+        { en: "chef", cn: "主厨；厨师", phonetic: "/ʃef/", spell: false },
+    ],
+
     "Unit 9 Lesson 2": [
         // ---- 需掌握 ----
         { en: "butter", cn: "黄油", phonetic: "/ˈbʌtə(r)/" },
